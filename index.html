@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tejidos de Ensueño Lina</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header>
+  <h1>TEJIDOS DE ENSUEÑO LINA</h1>
+  <p>Creaciones tejidas a mano con amor 💖</p>
+</header>
+
+<!-- Categorías -->
+<section id="categorias" class="contenedor">
+  <h2>Elige una categoría</h2>
+  <div class="lista-categorias">
+    <button class="btn-categoria" data-categoria="animales">🐇 Animales</button>
+    <button class="btn-categoria" data-categoria="superheroes">🦸 Superhéroes</button>
+    <button class="btn-categoria" data-categoria="flores">🌸 Flores</button>
+    <button class="btn-categoria" data-categoria="animados">🎬 Animados</button>
+    <button class="btn-categoria" data-categoria="otros">✨ Otros</button>
+  </div>
+</section>
+
+<!-- Productos -->
+<section id="productos" class="contenedor" style="display:none;">
+  <button id="btn-volver-categorias" class="btn-volver">← Volver a categorías</button>
+  <div id="productos-galeria" class="galeria">
+
+    <!-- Animales -->
+    <div class="producto" data-categoria="animales">
+      <img src="imagenes/pulpito.png" alt="Pulpito tejido">
+      <h3>Pulpito</h3>
+      <p>S/ 10.00</p>
+      <label>Color (opcional):</label>
+      <input type="text" placeholder="Color de tu preferencia" class="color-input">
+      <label>Cantidad:</label>
+      <input type="number" class="cantidad" min="1" value="1">
+      <button class="btn-agregar">Agregar al carrito</button>
+    </div>
+
+    <div class="producto" data-categoria="animales">
+      <img src="imagenes/ballenita.png" alt="Ballenita tejida">
+      <h3>Ballenita</h3>
+      <p>S/ 15.00 (2x25.00)</p>
+      <label>Color (opcional):</label>
+      <input type="text" placeholder="Color de tu preferencia" class="color-input">
+      <label>Cantidad:</label>
+      <input type="number" class="cantidad" min="1" value="1">
+      <button class="btn-agregar">Agregar al carrito</button>
+    </div>
+
+    <div class="producto" data-categoria="animales">
+      <img src="imagenes/capibara.png" alt="Capibara tejido">
+      <h3>Capibara</h3>
+      <p>2 unidades por S/50.00 (1 normal + 1 con mochila de tortuga)</p>
+      <label>Cantidad:</label>
+      <input type="number" class="cantidad" min="1" value="1">
+      <button class="btn-agregar">Agregar al carrito</button>
+    </div>
+
+    <div class="producto" data-categoria="animales">
+      <img src="imagenes/abejita.png" alt="Abejita tejida">
+      <h3>Abejita</h3>
+      <p>S/ 15.00 (3x40.00)</p>
+      <label>Color (opcional):</label>
+      <input type="text" placeholder="Color de tu preferencia" class="color-input">
+      <label>Cantidad:</label>
+      <input type="number" class="cantidad" min="1" value="1">
+      <button class="btn-agregar">Agregar al carrito</button>
+    </div>
+
+    <div class="producto" data-categoria="animales">
+      <img src="imagenes/tortuguita.png" alt="Tortuguita tejida">
+      <h3>Tortuguita</h3>
+      <p>S/ 16 normal, S/ 20 Girasol/Rosa/Fresa</p>
+      <label>Color (opcional):</label>
+      <input type="text" placeholder="Color de tu preferencia (si aplica)" class="color-input">
+      <label>Cantidad:</label>
+      <input type="number" class="cantidad" min="1" value="1">
+      <button class="btn-agregar">Agregar al carrito</button>
+    </div>
+
+    <!-- Puedes agregar más productos para otras categorías aquí -->
+
+  </div>
+</section>
+
+<!-- Carrito flotante -->
+<div id="carrito-flotante">
+  <button id="btn-toggle-carrito">🛒 <span id="cantidad-carrito">0</span></button>
+  <div id="carrito-detalles">
+    <h3>Carrito 🛒</h3>
+    <div id="carrito-items"></div>
+    <p id="total">Total: S/ 0.00</p>
+    <h4>Datos para el pedido</h4>
+    <input type="text" id="nombre" placeholder="Nombre completo">
+    <input type="text" id="telefono" placeholder="Teléfono">
+    <input type="text" id="direccion" placeholder="Dirección o punto de encuentro">
+    <button id="btn-whatsapp">📲 Enviar pedido por WhatsApp</button>
+  </div>
+</div>
+
+<footer>
+  <p>Síguenos y contáctanos:</p>
+  <a href="https://instagram.com/tejidos_lina" target="_blank" class="btn-instagram">Instagram</a>
+  <a href="https://wa.me/51936721093" target="_blank" class="btn-whatsapp">WhatsApp</a>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
+
+
+
+
+
